@@ -1,6 +1,7 @@
 Hei, Minun nimi on Vadim!  ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)
 ===============================================================================================================================
 
+
 👨🏻‍💻 Minusta:
 
 Olen backend-/frontend-kehittäjä. Olen opiskellut kolme vuotta ohjelmoijaksi ja opiskelin ohjelmoinnin perusteet kielillä Java, JavaScript, TypeScript ja C#. Olen opiskellut tietokantoja ja QA-testausta. Tällä hetkellä pääasiassa koodaan backendissä. Hallitsen hyvin Springin, Spring Bootin ja puhtaan arkkitehtuurin keskeiset periaatteet. Olen työskennellyt Reactin, CSS:n ja HTML:n parissa. Minulla on jo useita projekteja. Esimerkiksi valuutanmuunnin, Go-peli Javalla ja suomen kielioppisivusto.
